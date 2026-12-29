@@ -12,5 +12,3 @@ Hi, I’m @Kpalollis<br>I’m interested in Web development<br>I’m currently l
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight)
